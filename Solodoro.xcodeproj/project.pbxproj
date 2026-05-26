@@ -1,0 +1,750 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01D2508325751DF0CCBD7C81 /* ActiveSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BC5F4D9364ADC47C9B46016 /* ActiveSessionView.swift */; };
+		09846F0219E5FCEC172C08BB /* EnergyFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ADD4D9F6A392C88FAC65425 /* EnergyFeedback.swift */; };
+		115EB34089D817B2EAC3FB7A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 20AF13C78BDCE7657A3AC92B /* Localizable.xcstrings */; };
+		16148FFFB7C2806FDBF5F5E8 /* OnboardingPage2.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF8D571F9624406501BA883 /* OnboardingPage2.swift */; };
+		22343848FF52ED911A9C2E7A /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 571D6769DA4A368CE6B82B02 /* StoreService.swift */; };
+		2ACADF3896CE7CE0227FFAA3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CCD9BC98094D8B48226D6D8C /* Assets.xcassets */; };
+		2D77E041470EE49ED2D51DEA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537F8C1703CE9D01F4664E10 /* RootView.swift */; };
+		2E89E42F2F060B07B871C868 /* EnergyLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFCEDB5FE38E3B00A74F2D03 /* EnergyLevel.swift */; };
+		4165E697E299F9B85F311C22 /* EngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD933A4790489F8468DF4C3 /* EngineTests.swift */; };
+		442363A7B86E089C819BD023 /* OnboardingPage3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F6270724F1C70842486A20 /* OnboardingPage3.swift */; };
+		44375316AF542EE972AD6FD9 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47EC69346FAD33B0E037F64E /* HomeView.swift */; };
+		485BA9F41B85A4EEBCBD41AC /* FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F99E05C73E04059609455D /* FocusSession.swift */; };
+		4987219F2C918E35F0341FA6 /* RewardCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AD0B53E893496FF9966CFE0 /* RewardCalculator.swift */; };
+		4D38703A66F8C48EF3B2A713 /* SolodoroCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67568491D76D185DED863448 /* SolodoroCard.swift */; };
+		530A6945E54D72B0315742BC /* AdaptiveEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 724E3E05A7D3087F982BB881 /* AdaptiveEngine.swift */; };
+		58C4EBFDA3E0B09B1CB1D11F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 404F8F022FF95C527362F542 /* SettingsView.swift */; };
+		59FE17FFEEEF7CEC471B4339 /* ThompsonSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 747BFAF4AF02BDBD0CA24A26 /* ThompsonSampler.swift */; };
+		5AE993660453DCC620D238B7 /* HapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5A7AB0BB62D4180A54DF41 /* HapticsService.swift */; };
+		607B41E74AF2E697FB315B93 /* HourlyChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0105A385175D259AAD19FBA /* HourlyChart.swift */; };
+		6B29073A911EAC33EBB0902C /* RandomSampling.swift in Sources */ = {isa = PBXBuildFile; fileRef = A95AFE4B3FC308246E610CCC /* RandomSampling.swift */; };
+		7380A04C0C8D03126B400AD5 /* InsightCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0416AD3B60B594FDBDF6C933 /* InsightCard.swift */; };
+		7B200B839931E60A5FE0D4FE /* SolodoroAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A74A9D2AEFAB66CB4D6D7F84 /* SolodoroAttributes.swift */; };
+		7FEC990722ADC57570E1D39A /* QuickStartButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212D27A730173A484199C4EA /* QuickStartButton.swift */; };
+		85BFB336D51D72B5FE313ACE /* TimerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC6F047969D254F04E38881E /* TimerService.swift */; };
+		89976BDC1115DEF44D98966B /* AlgorithmExplanationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D235C0F391310DC0C590489 /* AlgorithmExplanationView.swift */; };
+		92692F607F42985ABA9AAFA1 /* EndSessionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0AD8550B63F992ED33CDDCD /* EndSessionSheet.swift */; };
+		9DB00AD6450CD04A23D6A02E /* TimerDigits.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2365D3539F4FCE5E86BFEE /* TimerDigits.swift */; };
+		9F9FEBA244D0DD95B154C6BE /* LiveActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B45DFA7C660609F9A074B8B /* LiveActivityService.swift */; };
+		A0A515EE7C59DDF2BD3089F1 /* TimeInterval+Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = 367E1E8092F64F7495B22FD1 /* TimeInterval+Format.swift */; };
+		AA0B908B67AB17907CD7A3F4 /* SessionOutcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59EFF3585FF1A9020D933392 /* SessionOutcome.swift */; };
+		AAEAFAEE3ADDE69B06DC93CC /* HistoryList.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F19E43BD38EC62BBFE7E4A /* HistoryList.swift */; };
+		AE6F53C30C14226AB99A9CC9 /* ICloudService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20345FF521EF3B1F767E7FA4 /* ICloudService.swift */; };
+		B35909A793F1B67F79944687 /* Date+Solodoro.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8547FC049A594D83EA341A6C /* Date+Solodoro.swift */; };
+		B5044F5639EBBCDB95489FEB /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40F3AF03D62B4F7D7245A991 /* PaywallView.swift */; };
+		BB9A4C6782B481ECD64CB9B7 /* SessionCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853555B06A88E4F9ADBDE341 /* SessionCompleteView.swift */; };
+		BE056D0889F4179188748889 /* PaywallFeatureRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2AC061702AD25F7F2EC3CC /* PaywallFeatureRow.swift */; };
+		C3C5A9B55316BCE4C5F240D0 /* SolodoroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E5E032BCD67ED117FD9CF7 /* SolodoroApp.swift */; };
+		C7C96429B956C753AD8459B5 /* FocusContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63FE26D0786CCF70F6C292C7 /* FocusContext.swift */; };
+		CBE8DA5A85E757CA89829A4E /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AB3739C7A6D0640F08750C /* NotificationService.swift */; };
+		CF8D4ACFB3F65550B4134F42 /* PauseResumeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6897B3D3DA62B517BEF81F7C /* PauseResumeButton.swift */; };
+		DAE7EFDFE3C77E2D7A71BB36 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F481C665E05DDBDB3F48A7A /* AppDelegate.swift */; };
+		DAFF2E2A5437ACAA1F8E4717 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A136C8A470C1E6F477AF2EF /* AboutView.swift */; };
+		DCDFCE94802AF389ABA0EE5B /* ContextBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BB6A38E3C23A4C6152D4CFC /* ContextBuilder.swift */; };
+		DD87B91AFDFFE7C0A8AA2DB4 /* OnboardingPage1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 627128ACEA88CFE23FBC6A7C /* OnboardingPage1.swift */; };
+		E081E8A0B214CDB728CA56C4 /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3293CB2D8F47DA563CA30649 /* InsightsView.swift */; };
+		E3E995A235A8010EA465ABDE /* BreakSuggestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF391B11DB1852DB081483AA /* BreakSuggestion.swift */; };
+		E5522971280B6E17AF96D77E /* UCBSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73A82CA5A1D61C12ABD43E94 /* UCBSampler.swift */; };
+		E7575B49C64D5FED99FFC02C /* EmojiPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D25B049D57DFC9CE3B79FF16 /* EmojiPicker.swift */; };
+		F12292F242E59D447075A4F8 /* Color+Tokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9806594E6DE049CEE44B67D0 /* Color+Tokens.swift */; };
+		F18E8F929CF93E499CDEEEC9 /* RecommendationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DEEA5C8E5DB3552F8A1DDF2 /* RecommendationCard.swift */; };
+		F7880DFF9A9FC0C1AFD050B9 /* SolodoroButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA2323B1873F63A9AAE88CB /* SolodoroButton.swift */; };
+		FE2720E7D787F48566DE118B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 759B69EDCFC728DE3E73A17D /* OnboardingView.swift */; };
+		FEDBA52D89732E6795531A4E /* TimerRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8BA47B8249A9758C57FDE65 /* TimerRingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		80E55554A3A968D7F59786DA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5982F42EF8C21F3D13C95A02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8B0E4B10970AFC21DAEBABCB;
+			remoteInfo = Solodoro;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0416AD3B60B594FDBDF6C933 /* InsightCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightCard.swift; sourceTree = "<group>"; };
+		0AD933A4790489F8468DF4C3 /* EngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineTests.swift; sourceTree = "<group>"; };
+		0BB6A38E3C23A4C6152D4CFC /* ContextBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextBuilder.swift; sourceTree = "<group>"; };
+		1A136C8A470C1E6F477AF2EF /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		20345FF521EF3B1F767E7FA4 /* ICloudService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICloudService.swift; sourceTree = "<group>"; };
+		20AF13C78BDCE7657A3AC92B /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		212D27A730173A484199C4EA /* QuickStartButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStartButton.swift; sourceTree = "<group>"; };
+		2ADD4D9F6A392C88FAC65425 /* EnergyFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyFeedback.swift; sourceTree = "<group>"; };
+		3293CB2D8F47DA563CA30649 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		367E1E8092F64F7495B22FD1 /* TimeInterval+Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimeInterval+Format.swift"; sourceTree = "<group>"; };
+		3D235C0F391310DC0C590489 /* AlgorithmExplanationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgorithmExplanationView.swift; sourceTree = "<group>"; };
+		3DA2323B1873F63A9AAE88CB /* SolodoroButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroButton.swift; sourceTree = "<group>"; };
+		404F8F022FF95C527362F542 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		40F3AF03D62B4F7D7245A991 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		47EC69346FAD33B0E037F64E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		4F481C665E05DDBDB3F48A7A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		537F8C1703CE9D01F4664E10 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		571D6769DA4A368CE6B82B02 /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreService.swift; sourceTree = "<group>"; };
+		59EFF3585FF1A9020D933392 /* SessionOutcome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionOutcome.swift; sourceTree = "<group>"; };
+		5A2AC061702AD25F7F2EC3CC /* PaywallFeatureRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallFeatureRow.swift; sourceTree = "<group>"; };
+		5DEEA5C8E5DB3552F8A1DDF2 /* RecommendationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationCard.swift; sourceTree = "<group>"; };
+		627128ACEA88CFE23FBC6A7C /* OnboardingPage1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage1.swift; sourceTree = "<group>"; };
+		63FE26D0786CCF70F6C292C7 /* FocusContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusContext.swift; sourceTree = "<group>"; };
+		67568491D76D185DED863448 /* SolodoroCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroCard.swift; sourceTree = "<group>"; };
+		6897B3D3DA62B517BEF81F7C /* PauseResumeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PauseResumeButton.swift; sourceTree = "<group>"; };
+		6AD0B53E893496FF9966CFE0 /* RewardCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardCalculator.swift; sourceTree = "<group>"; };
+		70E5E032BCD67ED117FD9CF7 /* SolodoroApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroApp.swift; sourceTree = "<group>"; };
+		724E3E05A7D3087F982BB881 /* AdaptiveEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveEngine.swift; sourceTree = "<group>"; };
+		73A82CA5A1D61C12ABD43E94 /* UCBSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCBSampler.swift; sourceTree = "<group>"; };
+		747BFAF4AF02BDBD0CA24A26 /* ThompsonSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThompsonSampler.swift; sourceTree = "<group>"; };
+		759B69EDCFC728DE3E73A17D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		79F6270724F1C70842486A20 /* OnboardingPage3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage3.swift; sourceTree = "<group>"; };
+		853555B06A88E4F9ADBDE341 /* SessionCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCompleteView.swift; sourceTree = "<group>"; };
+		8547FC049A594D83EA341A6C /* Date+Solodoro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Solodoro.swift"; sourceTree = "<group>"; };
+		8BC5F4D9364ADC47C9B46016 /* ActiveSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveSessionView.swift; sourceTree = "<group>"; };
+		9806594E6DE049CEE44B67D0 /* Color+Tokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Tokens.swift"; sourceTree = "<group>"; };
+		9B45DFA7C660609F9A074B8B /* LiveActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityService.swift; sourceTree = "<group>"; };
+		A0AD8550B63F992ED33CDDCD /* EndSessionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndSessionSheet.swift; sourceTree = "<group>"; };
+		A74A9D2AEFAB66CB4D6D7F84 /* SolodoroAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroAttributes.swift; sourceTree = "<group>"; };
+		A8BA47B8249A9758C57FDE65 /* TimerRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerRingView.swift; sourceTree = "<group>"; };
+		A95AFE4B3FC308246E610CCC /* RandomSampling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomSampling.swift; sourceTree = "<group>"; };
+		AC6F047969D254F04E38881E /* TimerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerService.swift; sourceTree = "<group>"; };
+		B5D43FE78606797A6446498E /* Solodoro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Solodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD2365D3539F4FCE5E86BFEE /* TimerDigits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerDigits.swift; sourceTree = "<group>"; };
+		BF391B11DB1852DB081483AA /* BreakSuggestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreakSuggestion.swift; sourceTree = "<group>"; };
+		C4F19E43BD38EC62BBFE7E4A /* HistoryList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryList.swift; sourceTree = "<group>"; };
+		CCD9BC98094D8B48226D6D8C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CFCEDB5FE38E3B00A74F2D03 /* EnergyLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyLevel.swift; sourceTree = "<group>"; };
+		D0105A385175D259AAD19FBA /* HourlyChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HourlyChart.swift; sourceTree = "<group>"; };
+		D1F9A8A0D261DAD98773C0AE /* SolodoroTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SolodoroTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D25B049D57DFC9CE3B79FF16 /* EmojiPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiPicker.swift; sourceTree = "<group>"; };
+		D6F99E05C73E04059609455D /* FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
+		DEF8D571F9624406501BA883 /* OnboardingPage2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage2.swift; sourceTree = "<group>"; };
+		ED5A7AB0BB62D4180A54DF41 /* HapticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsService.swift; sourceTree = "<group>"; };
+		F3AB3739C7A6D0640F08750C /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		14D60C4B50854F72824407C7 /* Active */ = {
+			isa = PBXGroup;
+			children = (
+				8BC5F4D9364ADC47C9B46016 /* ActiveSessionView.swift */,
+				A0AD8550B63F992ED33CDDCD /* EndSessionSheet.swift */,
+				6897B3D3DA62B517BEF81F7C /* PauseResumeButton.swift */,
+				BD2365D3539F4FCE5E86BFEE /* TimerDigits.swift */,
+			);
+			path = Active;
+			sourceTree = "<group>";
+		};
+		20B02E878EAF3CF90FF31626 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				9806594E6DE049CEE44B67D0 /* Color+Tokens.swift */,
+				8547FC049A594D83EA341A6C /* Date+Solodoro.swift */,
+				367E1E8092F64F7495B22FD1 /* TimeInterval+Format.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		211016981A99391BA6973BE3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4F481C665E05DDBDB3F48A7A /* AppDelegate.swift */,
+				537F8C1703CE9D01F4664E10 /* RootView.swift */,
+				70E5E032BCD67ED117FD9CF7 /* SolodoroApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2CF9E1B70E50B37E6414909F /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				C4F19E43BD38EC62BBFE7E4A /* HistoryList.swift */,
+				D0105A385175D259AAD19FBA /* HourlyChart.swift */,
+				0416AD3B60B594FDBDF6C933 /* InsightCard.swift */,
+				3293CB2D8F47DA563CA30649 /* InsightsView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		2E31DC36EDDD98DE2B540B8E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				47EC69346FAD33B0E037F64E /* HomeView.swift */,
+				212D27A730173A484199C4EA /* QuickStartButton.swift */,
+				5DEEA5C8E5DB3552F8A1DDF2 /* RecommendationCard.swift */,
+				A8BA47B8249A9758C57FDE65 /* TimerRingView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		2FCB5D81FD3EBF64961507C3 /* Complete */ = {
+			isa = PBXGroup;
+			children = (
+				BF391B11DB1852DB081483AA /* BreakSuggestion.swift */,
+				2ADD4D9F6A392C88FAC65425 /* EnergyFeedback.swift */,
+				853555B06A88E4F9ADBDE341 /* SessionCompleteView.swift */,
+			);
+			path = Complete;
+			sourceTree = "<group>";
+		};
+		4E2794EF4DF3BC547AF82CF8 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				724E3E05A7D3087F982BB881 /* AdaptiveEngine.swift */,
+				0BB6A38E3C23A4C6152D4CFC /* ContextBuilder.swift */,
+				A95AFE4B3FC308246E610CCC /* RandomSampling.swift */,
+				6AD0B53E893496FF9966CFE0 /* RewardCalculator.swift */,
+				747BFAF4AF02BDBD0CA24A26 /* ThompsonSampler.swift */,
+				73A82CA5A1D61C12ABD43E94 /* UCBSampler.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		6B2C5A750E692483615DEBD6 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				A74A9D2AEFAB66CB4D6D7F84 /* SolodoroAttributes.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		7205DA5F10C9DDC48004A4D5 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				D25B049D57DFC9CE3B79FF16 /* EmojiPicker.swift */,
+				3DA2323B1873F63A9AAE88CB /* SolodoroButton.swift */,
+				67568491D76D185DED863448 /* SolodoroCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		73D62F0B0E3677DDC4F57E17 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				14D60C4B50854F72824407C7 /* Active */,
+				2FCB5D81FD3EBF64961507C3 /* Complete */,
+				7205DA5F10C9DDC48004A4D5 /* Components */,
+				2E31DC36EDDD98DE2B540B8E /* Home */,
+				2CF9E1B70E50B37E6414909F /* Insights */,
+				975122D60A3A524334E9AE6A /* Onboarding */,
+				A69670F5926BAB1E5601BE3B /* Paywall */,
+				E200570D698A65C6989A6C3E /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		975122D60A3A524334E9AE6A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				627128ACEA88CFE23FBC6A7C /* OnboardingPage1.swift */,
+				DEF8D571F9624406501BA883 /* OnboardingPage2.swift */,
+				79F6270724F1C70842486A20 /* OnboardingPage3.swift */,
+				759B69EDCFC728DE3E73A17D /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		97EC1D97454E3548BE55BF1A = {
+			isa = PBXGroup;
+			children = (
+				F65DE9A68532E210A61F648D /* Solodoro */,
+				FE6A909622EB197C4FC206E9 /* SolodoroTests */,
+				FDF6E308F23162E29A998C4B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A69670F5926BAB1E5601BE3B /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				5A2AC061702AD25F7F2EC3CC /* PaywallFeatureRow.swift */,
+				40F3AF03D62B4F7D7245A991 /* PaywallView.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		CF1F1D591B31CD9820C05E11 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CCD9BC98094D8B48226D6D8C /* Assets.xcassets */,
+				20AF13C78BDCE7657A3AC92B /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E200570D698A65C6989A6C3E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1A136C8A470C1E6F477AF2EF /* AboutView.swift */,
+				3D235C0F391310DC0C590489 /* AlgorithmExplanationView.swift */,
+				404F8F022FF95C527362F542 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F5FEA754E85CD3731317F6C2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CFCEDB5FE38E3B00A74F2D03 /* EnergyLevel.swift */,
+				63FE26D0786CCF70F6C292C7 /* FocusContext.swift */,
+				D6F99E05C73E04059609455D /* FocusSession.swift */,
+				59EFF3585FF1A9020D933392 /* SessionOutcome.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F65DE9A68532E210A61F648D /* Solodoro */ = {
+			isa = PBXGroup;
+			children = (
+				211016981A99391BA6973BE3 /* App */,
+				4E2794EF4DF3BC547AF82CF8 /* Engine */,
+				20B02E878EAF3CF90FF31626 /* Extensions */,
+				6B2C5A750E692483615DEBD6 /* LiveActivity */,
+				F5FEA754E85CD3731317F6C2 /* Models */,
+				CF1F1D591B31CD9820C05E11 /* Resources */,
+				FE22B32B0278717759B7A961 /* Services */,
+				73D62F0B0E3677DDC4F57E17 /* Views */,
+			);
+			path = Solodoro;
+			sourceTree = "<group>";
+		};
+		FDF6E308F23162E29A998C4B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B5D43FE78606797A6446498E /* Solodoro.app */,
+				D1F9A8A0D261DAD98773C0AE /* SolodoroTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE22B32B0278717759B7A961 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				ED5A7AB0BB62D4180A54DF41 /* HapticsService.swift */,
+				20345FF521EF3B1F767E7FA4 /* ICloudService.swift */,
+				9B45DFA7C660609F9A074B8B /* LiveActivityService.swift */,
+				F3AB3739C7A6D0640F08750C /* NotificationService.swift */,
+				571D6769DA4A368CE6B82B02 /* StoreService.swift */,
+				AC6F047969D254F04E38881E /* TimerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FE6A909622EB197C4FC206E9 /* SolodoroTests */ = {
+			isa = PBXGroup;
+			children = (
+				0AD933A4790489F8468DF4C3 /* EngineTests.swift */,
+			);
+			name = SolodoroTests;
+			path = Tests/SolodoroTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8B0E4B10970AFC21DAEBABCB /* Solodoro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECAE0DEE4BB34A5922E03396 /* Build configuration list for PBXNativeTarget "Solodoro" */;
+			buildPhases = (
+				98073203C2F56E78607D6515 /* Sources */,
+				3DA550507A771C0C664C12D3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Solodoro;
+			packageProductDependencies = (
+			);
+			productName = Solodoro;
+			productReference = B5D43FE78606797A6446498E /* Solodoro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9D6FEFF36B1CEE1A23C9B7A5 /* SolodoroTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D0EC34897E452526939F94D /* Build configuration list for PBXNativeTarget "SolodoroTests" */;
+			buildPhases = (
+				8AF81F9DB011B65808D1A96A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				099EC27FE6E3898FC51BB639 /* PBXTargetDependency */,
+			);
+			name = SolodoroTests;
+			packageProductDependencies = (
+			);
+			productName = SolodoroTests;
+			productReference = D1F9A8A0D261DAD98773C0AE /* SolodoroTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5982F42EF8C21F3D13C95A02 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8B0E4B10970AFC21DAEBABCB = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 753A196CCCC1DD275BB2C0AD /* Build configuration list for PBXProject "Solodoro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 97EC1D97454E3548BE55BF1A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FDF6E308F23162E29A998C4B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8B0E4B10970AFC21DAEBABCB /* Solodoro */,
+				9D6FEFF36B1CEE1A23C9B7A5 /* SolodoroTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3DA550507A771C0C664C12D3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2ACADF3896CE7CE0227FFAA3 /* Assets.xcassets in Resources */,
+				115EB34089D817B2EAC3FB7A /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8AF81F9DB011B65808D1A96A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4165E697E299F9B85F311C22 /* EngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98073203C2F56E78607D6515 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAFF2E2A5437ACAA1F8E4717 /* AboutView.swift in Sources */,
+				01D2508325751DF0CCBD7C81 /* ActiveSessionView.swift in Sources */,
+				530A6945E54D72B0315742BC /* AdaptiveEngine.swift in Sources */,
+				89976BDC1115DEF44D98966B /* AlgorithmExplanationView.swift in Sources */,
+				DAE7EFDFE3C77E2D7A71BB36 /* AppDelegate.swift in Sources */,
+				E3E995A235A8010EA465ABDE /* BreakSuggestion.swift in Sources */,
+				F12292F242E59D447075A4F8 /* Color+Tokens.swift in Sources */,
+				DCDFCE94802AF389ABA0EE5B /* ContextBuilder.swift in Sources */,
+				B35909A793F1B67F79944687 /* Date+Solodoro.swift in Sources */,
+				E7575B49C64D5FED99FFC02C /* EmojiPicker.swift in Sources */,
+				92692F607F42985ABA9AAFA1 /* EndSessionSheet.swift in Sources */,
+				09846F0219E5FCEC172C08BB /* EnergyFeedback.swift in Sources */,
+				2E89E42F2F060B07B871C868 /* EnergyLevel.swift in Sources */,
+				C7C96429B956C753AD8459B5 /* FocusContext.swift in Sources */,
+				485BA9F41B85A4EEBCBD41AC /* FocusSession.swift in Sources */,
+				5AE993660453DCC620D238B7 /* HapticsService.swift in Sources */,
+				AAEAFAEE3ADDE69B06DC93CC /* HistoryList.swift in Sources */,
+				44375316AF542EE972AD6FD9 /* HomeView.swift in Sources */,
+				607B41E74AF2E697FB315B93 /* HourlyChart.swift in Sources */,
+				AE6F53C30C14226AB99A9CC9 /* ICloudService.swift in Sources */,
+				7380A04C0C8D03126B400AD5 /* InsightCard.swift in Sources */,
+				E081E8A0B214CDB728CA56C4 /* InsightsView.swift in Sources */,
+				9F9FEBA244D0DD95B154C6BE /* LiveActivityService.swift in Sources */,
+				CBE8DA5A85E757CA89829A4E /* NotificationService.swift in Sources */,
+				DD87B91AFDFFE7C0A8AA2DB4 /* OnboardingPage1.swift in Sources */,
+				16148FFFB7C2806FDBF5F5E8 /* OnboardingPage2.swift in Sources */,
+				442363A7B86E089C819BD023 /* OnboardingPage3.swift in Sources */,
+				FE2720E7D787F48566DE118B /* OnboardingView.swift in Sources */,
+				CF8D4ACFB3F65550B4134F42 /* PauseResumeButton.swift in Sources */,
+				BE056D0889F4179188748889 /* PaywallFeatureRow.swift in Sources */,
+				B5044F5639EBBCDB95489FEB /* PaywallView.swift in Sources */,
+				7FEC990722ADC57570E1D39A /* QuickStartButton.swift in Sources */,
+				6B29073A911EAC33EBB0902C /* RandomSampling.swift in Sources */,
+				F18E8F929CF93E499CDEEEC9 /* RecommendationCard.swift in Sources */,
+				4987219F2C918E35F0341FA6 /* RewardCalculator.swift in Sources */,
+				2D77E041470EE49ED2D51DEA /* RootView.swift in Sources */,
+				BB9A4C6782B481ECD64CB9B7 /* SessionCompleteView.swift in Sources */,
+				AA0B908B67AB17907CD7A3F4 /* SessionOutcome.swift in Sources */,
+				58C4EBFDA3E0B09B1CB1D11F /* SettingsView.swift in Sources */,
+				C3C5A9B55316BCE4C5F240D0 /* SolodoroApp.swift in Sources */,
+				7B200B839931E60A5FE0D4FE /* SolodoroAttributes.swift in Sources */,
+				F7880DFF9A9FC0C1AFD050B9 /* SolodoroButton.swift in Sources */,
+				4D38703A66F8C48EF3B2A713 /* SolodoroCard.swift in Sources */,
+				22343848FF52ED911A9C2E7A /* StoreService.swift in Sources */,
+				59FE17FFEEEF7CEC471B4339 /* ThompsonSampler.swift in Sources */,
+				A0A515EE7C59DDF2BD3089F1 /* TimeInterval+Format.swift in Sources */,
+				9DB00AD6450CD04A23D6A02E /* TimerDigits.swift in Sources */,
+				FEDBA52D89732E6795531A4E /* TimerRingView.swift in Sources */,
+				85BFB336D51D72B5FE313ACE /* TimerService.swift in Sources */,
+				E5522971280B6E17AF96D77E /* UCBSampler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		099EC27FE6E3898FC51BB639 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8B0E4B10970AFC21DAEBABCB /* Solodoro */;
+			targetProxy = 80E55554A3A968D7F59786DA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0FD6C6D0EECEC5A6A399F985 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.efekurucay.solodoro.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Solodoro.app/Solodoro";
+			};
+			name = Debug;
+		};
+		16C653F81A8BFA91565FA499 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		2818E80A2E74BA2DAA0D45D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_KEY_CFBundleDisplayName = Solodoro;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.efekurucay.solodoro;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		300114F4C3009A715360BD08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_KEY_CFBundleDisplayName = Solodoro;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.efekurucay.solodoro;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5DE61CE1AC811CC270262006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.efekurucay.solodoro.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Solodoro.app/Solodoro";
+			};
+			name = Release;
+		};
+		EBEDE002883676B95646E904 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6D0EC34897E452526939F94D /* Build configuration list for PBXNativeTarget "SolodoroTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0FD6C6D0EECEC5A6A399F985 /* Debug */,
+				5DE61CE1AC811CC270262006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		753A196CCCC1DD275BB2C0AD /* Build configuration list for PBXProject "Solodoro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBEDE002883676B95646E904 /* Debug */,
+				16C653F81A8BFA91565FA499 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ECAE0DEE4BB34A5922E03396 /* Build configuration list for PBXNativeTarget "Solodoro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2818E80A2E74BA2DAA0D45D4 /* Debug */,
+				300114F4C3009A715360BD08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5982F42EF8C21F3D13C95A02 /* Project object */;
+}
