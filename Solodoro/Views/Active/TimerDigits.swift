@@ -8,5 +8,6 @@ struct TimerDigits: View {
             .font(.system(size: 72, weight: .light, design: .monospaced))
             .foregroundStyle(Color.textPrimary)
             .monospacedDigit()
+            .accessibilityLabel(timeString)
     }
 }

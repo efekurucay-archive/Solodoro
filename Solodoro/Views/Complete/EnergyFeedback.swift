@@ -23,6 +23,7 @@ struct EnergyFeedback: View {
                     }
                 }
                 .buttonStyle(.plain)
+                .accessibilityLabel(String(localized: "\(level.localizationKey)"))
             }
         }
     }
