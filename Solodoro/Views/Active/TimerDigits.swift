@@ -1,7 +1,12 @@
 import SwiftUI
 
 struct TimerDigits: View {
+    let timeString: String
+
     var body: some View {
-        Text("TimerDigits — FAZ 5")
+        Text(timeString)
+            .font(.system(size: 72, weight: .light, design: .monospaced))
+            .foregroundStyle(Color.textPrimary)
+            .monospacedDigit()
     }
 }

@@ -2,8 +2,8 @@ import SwiftUI
 
 struct SolodoroButton: View {
     let title: String
-    let action: () -> Void
     var style: Style = .primary
+    let action: () -> Void
 
     enum Style {
         case primary, secondary, text

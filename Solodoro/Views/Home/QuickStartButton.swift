@@ -1,7 +1,12 @@
 import SwiftUI
 
 struct QuickStartButton: View {
+    let action: () -> Void
+
     var body: some View {
-        Text("QuickStartButton — FAZ 5")
+        SolodoroButton(
+            title: String(localized: "home_start_button"),
+            action: action
+        )
     }
 }

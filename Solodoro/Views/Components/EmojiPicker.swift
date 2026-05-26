@@ -1,7 +1,9 @@
 import SwiftUI
 
 struct EmojiPicker: View {
+    let onSelect: (EnergyLevel) -> Void
+
     var body: some View {
-        Text("EmojiPicker — FAZ 6")
+        EnergyFeedback(onSelect: onSelect)
     }
 }
