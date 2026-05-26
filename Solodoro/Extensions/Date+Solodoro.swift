@@ -10,4 +10,21 @@ extension Date {
         default: 3
         }
     }
+
+    var bucketLabel: String {
+        switch hourBucket {
+        case 0: String(localized: "bucket_morning")
+        case 1: String(localized: "bucket_midday")
+        case 2: String(localized: "bucket_afternoon")
+        default: String(localized: "bucket_evening")
+        }
+    }
+
+    var startOfDay: Date {
+        Calendar.current.startOfDay(for: self)
+    }
+
+    func minutesSince(_ other: Date) -> Int {
+        Int(timeIntervalSince(other) / 60.0)
+    }
 }

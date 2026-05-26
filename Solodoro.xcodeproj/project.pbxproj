@@ -12,6 +12,7 @@
 		115EB34089D817B2EAC3FB7A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 20AF13C78BDCE7657A3AC92B /* Localizable.xcstrings */; };
 		16148FFFB7C2806FDBF5F5E8 /* OnboardingPage2.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF8D571F9624406501BA883 /* OnboardingPage2.swift */; };
 		22343848FF52ED911A9C2E7A /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 571D6769DA4A368CE6B82B02 /* StoreService.swift */; };
+		2652479A1B13C7385335F39A /* RewardCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2753C8107A91B796CC1D52ED /* RewardCalculatorTests.swift */; };
 		2ACADF3896CE7CE0227FFAA3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CCD9BC98094D8B48226D6D8C /* Assets.xcassets */; };
 		2D77E041470EE49ED2D51DEA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537F8C1703CE9D01F4664E10 /* RootView.swift */; };
 		2E89E42F2F060B07B871C868 /* EnergyLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFCEDB5FE38E3B00A74F2D03 /* EnergyLevel.swift */; };
@@ -25,6 +26,7 @@
 		58C4EBFDA3E0B09B1CB1D11F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 404F8F022FF95C527362F542 /* SettingsView.swift */; };
 		59FE17FFEEEF7CEC471B4339 /* ThompsonSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 747BFAF4AF02BDBD0CA24A26 /* ThompsonSampler.swift */; };
 		5AE993660453DCC620D238B7 /* HapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5A7AB0BB62D4180A54DF41 /* HapticsService.swift */; };
+		5DDB5FD659E0B223CA6B0CA2 /* ContextBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD4A45CAA26C581D44F2863 /* ContextBuilderTests.swift */; };
 		607B41E74AF2E697FB315B93 /* HourlyChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0105A385175D259AAD19FBA /* HourlyChart.swift */; };
 		6B29073A911EAC33EBB0902C /* RandomSampling.swift in Sources */ = {isa = PBXBuildFile; fileRef = A95AFE4B3FC308246E610CCC /* RandomSampling.swift */; };
 		7380A04C0C8D03126B400AD5 /* InsightCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0416AD3B60B594FDBDF6C933 /* InsightCard.swift */; };
@@ -44,6 +46,7 @@
 		BB9A4C6782B481ECD64CB9B7 /* SessionCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853555B06A88E4F9ADBDE341 /* SessionCompleteView.swift */; };
 		BE056D0889F4179188748889 /* PaywallFeatureRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2AC061702AD25F7F2EC3CC /* PaywallFeatureRow.swift */; };
 		C3C5A9B55316BCE4C5F240D0 /* SolodoroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E5E032BCD67ED117FD9CF7 /* SolodoroApp.swift */; };
+		C6AC57A4102A8653269B0EBE /* Spacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9F80EC5B8C3C1E62E47614E /* Spacing.swift */; };
 		C7C96429B956C753AD8459B5 /* FocusContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63FE26D0786CCF70F6C292C7 /* FocusContext.swift */; };
 		CBE8DA5A85E757CA89829A4E /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AB3739C7A6D0640F08750C /* NotificationService.swift */; };
 		CF8D4ACFB3F65550B4134F42 /* PauseResumeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6897B3D3DA62B517BEF81F7C /* PauseResumeButton.swift */; };
@@ -80,6 +83,7 @@
 		20345FF521EF3B1F767E7FA4 /* ICloudService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICloudService.swift; sourceTree = "<group>"; };
 		20AF13C78BDCE7657A3AC92B /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		212D27A730173A484199C4EA /* QuickStartButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStartButton.swift; sourceTree = "<group>"; };
+		2753C8107A91B796CC1D52ED /* RewardCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardCalculatorTests.swift; sourceTree = "<group>"; };
 		2ADD4D9F6A392C88FAC65425 /* EnergyFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyFeedback.swift; sourceTree = "<group>"; };
 		3293CB2D8F47DA563CA30649 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
 		367E1E8092F64F7495B22FD1 /* TimeInterval+Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimeInterval+Format.swift"; sourceTree = "<group>"; };
@@ -110,12 +114,14 @@
 		8BC5F4D9364ADC47C9B46016 /* ActiveSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveSessionView.swift; sourceTree = "<group>"; };
 		9806594E6DE049CEE44B67D0 /* Color+Tokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Tokens.swift"; sourceTree = "<group>"; };
 		9B45DFA7C660609F9A074B8B /* LiveActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityService.swift; sourceTree = "<group>"; };
+		9CD4A45CAA26C581D44F2863 /* ContextBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextBuilderTests.swift; sourceTree = "<group>"; };
 		A0AD8550B63F992ED33CDDCD /* EndSessionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndSessionSheet.swift; sourceTree = "<group>"; };
 		A74A9D2AEFAB66CB4D6D7F84 /* SolodoroAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroAttributes.swift; sourceTree = "<group>"; };
 		A8BA47B8249A9758C57FDE65 /* TimerRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerRingView.swift; sourceTree = "<group>"; };
 		A95AFE4B3FC308246E610CCC /* RandomSampling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomSampling.swift; sourceTree = "<group>"; };
 		AC6F047969D254F04E38881E /* TimerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerService.swift; sourceTree = "<group>"; };
 		B5D43FE78606797A6446498E /* Solodoro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Solodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9F80EC5B8C3C1E62E47614E /* Spacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spacing.swift; sourceTree = "<group>"; };
 		BD2365D3539F4FCE5E86BFEE /* TimerDigits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerDigits.swift; sourceTree = "<group>"; };
 		BF391B11DB1852DB081483AA /* BreakSuggestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreakSuggestion.swift; sourceTree = "<group>"; };
 		C4F19E43BD38EC62BBFE7E4A /* HistoryList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryList.swift; sourceTree = "<group>"; };
@@ -221,6 +227,7 @@
 				D25B049D57DFC9CE3B79FF16 /* EmojiPicker.swift */,
 				3DA2323B1873F63A9AAE88CB /* SolodoroButton.swift */,
 				67568491D76D185DED863448 /* SolodoroCard.swift */,
+				B9F80EC5B8C3C1E62E47614E /* Spacing.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -339,7 +346,9 @@
 		FE6A909622EB197C4FC206E9 /* SolodoroTests */ = {
 			isa = PBXGroup;
 			children = (
+				9CD4A45CAA26C581D44F2863 /* ContextBuilderTests.swift */,
 				0AD933A4790489F8468DF4C3 /* EngineTests.swift */,
+				2753C8107A91B796CC1D52ED /* RewardCalculatorTests.swift */,
 			);
 			name = SolodoroTests;
 			path = Tests/SolodoroTests;
@@ -435,7 +444,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5DDB5FD659E0B223CA6B0CA2 /* ContextBuilderTests.swift in Sources */,
 				4165E697E299F9B85F311C22 /* EngineTests.swift in Sources */,
+				2652479A1B13C7385335F39A /* RewardCalculatorTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -486,6 +497,7 @@
 				7B200B839931E60A5FE0D4FE /* SolodoroAttributes.swift in Sources */,
 				F7880DFF9A9FC0C1AFD050B9 /* SolodoroButton.swift in Sources */,
 				4D38703A66F8C48EF3B2A713 /* SolodoroCard.swift in Sources */,
+				C6AC57A4102A8653269B0EBE /* Spacing.swift in Sources */,
 				22343848FF52ED911A9C2E7A /* StoreService.swift in Sources */,
 				59FE17FFEEEF7CEC471B4339 /* ThompsonSampler.swift in Sources */,
 				A0A515EE7C59DDF2BD3089F1 /* TimeInterval+Format.swift in Sources */,
