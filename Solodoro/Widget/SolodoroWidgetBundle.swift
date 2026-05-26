@@ -1,3 +1,9 @@
-import Foundation
+import WidgetKit
+import SwiftUI
 
-// FAZ 14'te implement edilecek
+struct SolodoroWidgetBundle: WidgetBundle {
+    var body: some Widget {
+        SolodoroWidget()
+        SolodoroLiveActivity()
+    }
+}

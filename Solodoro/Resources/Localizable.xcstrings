@@ -1,5 +1,456 @@
 {
   "sourceLanguage" : "tr",
-  "strings" : {},
+  "strings" : {
+    "home_recommendation_minutes %d" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%d dakika önerilir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%d minutes recommended" } }
+      }
+    },
+    "home_recommendation_default" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hazır mısın?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Ready?" } }
+      }
+    },
+    "home_start_button" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Başla" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Start" } }
+      }
+    },
+    "home_custom_duration" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Süreyi değiştir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Change duration" } }
+      }
+    },
+    "home_today_summary %@ %d" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$d seans" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$d sessions" } }
+      }
+    },
+    "home_phase_cold_start" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İlk öğrenme dönemi. Standart 25 dakika ile başlıyoruz." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Initial learning period. Starting with standard 25 minutes." } }
+      }
+    },
+    "home_phase_exploration %d" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hangi sürede daha iyi odaklandığını öğreniyorum. %d dakika öneriyorum." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Learning which duration works best for you. Suggesting %d minutes." } }
+      }
+    },
+    "home_phase_personalization_bucket %@ %d %d" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ seanslarında %2$d dakika ile %%%3$d verimliydin." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You were %3$d%% productive with %2$d minutes during %1$@ sessions." } }
+      }
+    },
+    "active_pause" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Duraklat" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Pause" } }
+      }
+    },
+    "active_resume" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Devam" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Resume" } }
+      }
+    },
+    "active_end_early" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Erken bitir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "End early" } }
+      }
+    },
+    "active_end_confirm_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seansı sonlandır?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "End session?" } }
+      }
+    },
+    "active_end_confirm_message" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu seans erken bitirilmiş sayılacak." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This session will be marked as ended early." } }
+      }
+    },
+    "active_of_total %d" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%d dakika içinden" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "of %d minutes" } }
+      }
+    },
+    "complete_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seans tamamlandı" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Session complete" } }
+      }
+    },
+    "complete_question" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Nasıl hissediyorsun?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "How do you feel?" } }
+      }
+    },
+    "complete_skip" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Atla" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Skip" } }
+      }
+    },
+    "complete_break_short" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "5 dakika mola önerilir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "5 minute break recommended" } }
+      }
+    },
+    "complete_break_long" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Uzun mola: 15 dakika önerilir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Long break: 15 minutes recommended" } }
+      }
+    },
+    "energy_drained" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bitkin" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Drained" } }
+      }
+    },
+    "energy_neutral" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Normal" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Neutral" } }
+      }
+    },
+    "energy_good" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İyi" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Good" } }
+      }
+    },
+    "energy_energized" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Enerjik" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Energized" } }
+      }
+    },
+    "insights_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İçgörüler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Insights" } }
+      }
+    },
+    "insights_today" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bugün" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Today" } }
+      }
+    },
+    "insights_hourly_performance" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Saat bazlı performans" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Hourly performance" } }
+      }
+    },
+    "insights_duration_performance" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Süre bazlı performans" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Duration performance" } }
+      }
+    },
+    "insights_weekly_trend" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Haftalık" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Weekly" } }
+      }
+    },
+    "insights_history" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Geçmiş" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "History" } }
+      }
+    },
+    "insights_how_it_works" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Nasıl çalışıyor?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "How does it work?" } }
+      }
+    },
+    "bucket_morning" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sabah" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Morning" } }
+      }
+    },
+    "bucket_midday" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Öğle" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Midday" } }
+      }
+    },
+    "bucket_afternoon" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Öğleden sonra" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Afternoon" } }
+      }
+    },
+    "bucket_evening" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Akşam" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Evening" } }
+      }
+    },
+    "settings_notifications" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bildirimler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Notifications" } }
+      }
+    },
+    "settings_session_end_notification" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seans bitti hatırlatması" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Session end reminder" } }
+      }
+    },
+    "settings_break_end_notification" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Mola bitti hatırlatması" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Break end reminder" } }
+      }
+    },
+    "settings_algorithm" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Algoritma" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Algorithm" } }
+      }
+    },
+    "settings_recommendation_mode" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bir sonraki süre tahmini" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Next duration prediction" } }
+      }
+    },
+    "settings_reset_algorithm" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Algoritmayı sıfırla" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reset algorithm" } }
+      }
+    },
+    "settings_reset_confirm" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tüm öğrenilmiş veriler silinecek. Emin misin?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "All learned data will be deleted. Are you sure?" } }
+      }
+    },
+    "settings_sounds" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sesler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sounds" } }
+      }
+    },
+    "settings_start_sound" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seans başlangıç sesi" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Session start sound" } }
+      }
+    },
+    "settings_end_sound" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seans bitiş sesi" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Session end sound" } }
+      }
+    },
+    "settings_sound_none" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sessiz" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Silent" } }
+      }
+    },
+    "settings_sound_soft" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yumuşak" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Soft" } }
+      }
+    },
+    "settings_sound_chime" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Çan" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Chime" } }
+      }
+    },
+    "settings_premium" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Premium" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Premium" } }
+      }
+    },
+    "settings_upgrade" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Premium'a yükselt" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Upgrade to Premium" } }
+      }
+    },
+    "settings_premium_active" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Premium üyesin" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You're Premium" } }
+      }
+    },
+    "onboarding_page1_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Pomodoro, sana göre" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Pomodoro, your way" } }
+      }
+    },
+    "onboarding_page1_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Solodoro klasik 25 dakika değildir. Senin saatine, gününe, yorgunluğuna göre süre önerir." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Solodoro isn't the classic 25 minutes. It suggests durations based on your time, day, and energy." } }
+      }
+    },
+    "onboarding_page2_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Birlikte öğreniriz" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "We learn together" } }
+      }
+    },
+    "onboarding_page2_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İlk 10 seans tanışma. Sonra hangi saatte hangi süre seni en verimli yapıyor, sezeriz." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "First 10 sessions are getting to know you. Then we sense which duration makes you most productive." } }
+      }
+    },
+    "onboarding_page3_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sen söyle, ben öğreneyim" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You tell, I learn" } }
+      }
+    },
+    "onboarding_page3_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Her seans sonu 3 saniyelik geri bildirim. Bu kadar. Algoritma gerisini halleder." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "3 seconds of feedback after each session. That's it. The algorithm handles the rest." } }
+      }
+    },
+    "onboarding_start" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Başla" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Start" } }
+      }
+    },
+    "paywall_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Solodoro Premium" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Solodoro Premium" } }
+      }
+    },
+    "paywall_subtitle" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sınırsız odak" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Unlimited focus" } }
+      }
+    },
+    "paywall_feature_unlimited" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sınırsız günlük seans" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Unlimited daily sessions" } }
+      }
+    },
+    "paywall_feature_custom" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Özelleştirilmiş süreler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Custom durations" } }
+      }
+    },
+    "paywall_feature_insights" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Detaylı insights" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Detailed insights" } }
+      }
+    },
+    "paywall_feature_icloud" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "iCloud senkronizasyon" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "iCloud sync" } }
+      }
+    },
+    "paywall_feature_live_activity" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Live Activity + Widget" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Live Activity + Widget" } }
+      }
+    },
+    "paywall_feature_future" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tüm gelecek özellikler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "All future features" } }
+      }
+    },
+    "paywall_purchase_button" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hayat boyu erişim" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Lifetime access" } }
+      }
+    },
+    "paywall_no_subscription" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Abonelik yok" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No subscription" } }
+      }
+    },
+    "paywall_restore" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Satın aldıklarımı geri yükle" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Restore purchases" } }
+      }
+    },
+    "notification_session_complete_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seans tamamlandı" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Session complete" } }
+      }
+    },
+    "notification_session_complete_body %d" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%d dakika odaklandın. Geri bildirim için dokun." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You focused for %d minutes. Tap for feedback." } }
+      }
+    },
+    "notification_break_complete_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Mola bitti" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Break over" } }
+      }
+    },
+    "notification_break_complete_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hazırsan yeni seansa başla." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Start a new session when you're ready." } }
+      }
+    },
+    "algorithm_explanation_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Solodoro nasıl öğrenir?" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "How does Solodoro learn?" } }
+      }
+    },
+    "algorithm_explanation_body" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Her seansını bir veri noktası olarak kabul ederim. Tamamlama oranını, enerji raporunu ve kesinti sayını birleştirip bir 'verimlilik skoru' hesaplarım. Bu skoru saat bucket'ına göre gruplayıp bir sonraki seansta sana en yüksek skoru getirecek süreyi tahmin ederim.\n\nİlk 10 seans tanışma süresidir, standart 25 dakika öneririm.\n\n10-50 arası keşif: az denenmiş süreleri önceliklendiririm.\n\n50+ seans kişiselleştirme: artık sana özgü bir model oluştu." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "I treat each session as a data point. I combine your completion rate, energy report, and interruption count into a 'productivity score.' I group this score by time of day and predict the duration that will bring you the highest score next session.\n\nFirst 10 sessions are getting-to-know-you — I suggest the standard 25 minutes.\n\n10-50 is exploration: I prioritize less-tried durations.\n\n50+ sessions is personalization: a model unique to you has formed." } }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Versiyon" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Version" } }
+      }
+    }
+  },
   "version" : "1.0"
 }

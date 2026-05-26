@@ -35,6 +35,7 @@
 		85BFB336D51D72B5FE313ACE /* TimerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC6F047969D254F04E38881E /* TimerService.swift */; };
 		89976BDC1115DEF44D98966B /* AlgorithmExplanationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D235C0F391310DC0C590489 /* AlgorithmExplanationView.swift */; };
 		92692F607F42985ABA9AAFA1 /* EndSessionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0AD8550B63F992ED33CDDCD /* EndSessionSheet.swift */; };
+		92EE7CBD2923BCA12D94A6C2 /* SolodoroWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2B26AF8336CE0D266E5600 /* SolodoroWidget.swift */; };
 		9DB00AD6450CD04A23D6A02E /* TimerDigits.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2365D3539F4FCE5E86BFEE /* TimerDigits.swift */; };
 		9F9FEBA244D0DD95B154C6BE /* LiveActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B45DFA7C660609F9A074B8B /* LiveActivityService.swift */; };
 		A0A515EE7C59DDF2BD3089F1 /* TimeInterval+Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = 367E1E8092F64F7495B22FD1 /* TimeInterval+Format.swift */; };
@@ -50,6 +51,8 @@
 		C7C96429B956C753AD8459B5 /* FocusContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63FE26D0786CCF70F6C292C7 /* FocusContext.swift */; };
 		CBE8DA5A85E757CA89829A4E /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AB3739C7A6D0640F08750C /* NotificationService.swift */; };
 		CF8D4ACFB3F65550B4134F42 /* PauseResumeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6897B3D3DA62B517BEF81F7C /* PauseResumeButton.swift */; };
+		D19E0486E6E6B167F9A6DDD7 /* SolodoroLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2DB467AE082A1E3937B6D24 /* SolodoroLiveActivity.swift */; };
+		D8639EC1E6487A8F6E1EAE40 /* SolodoroWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 768C0C0DA94E25262388004B /* SolodoroWidgetBundle.swift */; };
 		DAE7EFDFE3C77E2D7A71BB36 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F481C665E05DDBDB3F48A7A /* AppDelegate.swift */; };
 		DAFF2E2A5437ACAA1F8E4717 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A136C8A470C1E6F477AF2EF /* AboutView.swift */; };
 		DCDFCE94802AF389ABA0EE5B /* ContextBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BB6A38E3C23A4C6152D4CFC /* ContextBuilder.swift */; };
@@ -108,6 +111,7 @@
 		73A82CA5A1D61C12ABD43E94 /* UCBSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCBSampler.swift; sourceTree = "<group>"; };
 		747BFAF4AF02BDBD0CA24A26 /* ThompsonSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThompsonSampler.swift; sourceTree = "<group>"; };
 		759B69EDCFC728DE3E73A17D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		768C0C0DA94E25262388004B /* SolodoroWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroWidgetBundle.swift; sourceTree = "<group>"; };
 		79F6270724F1C70842486A20 /* OnboardingPage3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage3.swift; sourceTree = "<group>"; };
 		853555B06A88E4F9ADBDE341 /* SessionCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCompleteView.swift; sourceTree = "<group>"; };
 		8547FC049A594D83EA341A6C /* Date+Solodoro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Solodoro.swift"; sourceTree = "<group>"; };
@@ -119,6 +123,7 @@
 		A74A9D2AEFAB66CB4D6D7F84 /* SolodoroAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroAttributes.swift; sourceTree = "<group>"; };
 		A8BA47B8249A9758C57FDE65 /* TimerRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerRingView.swift; sourceTree = "<group>"; };
 		A95AFE4B3FC308246E610CCC /* RandomSampling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomSampling.swift; sourceTree = "<group>"; };
+		AC2B26AF8336CE0D266E5600 /* SolodoroWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroWidget.swift; sourceTree = "<group>"; };
 		AC6F047969D254F04E38881E /* TimerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerService.swift; sourceTree = "<group>"; };
 		B5D43FE78606797A6446498E /* Solodoro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Solodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B9F80EC5B8C3C1E62E47614E /* Spacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spacing.swift; sourceTree = "<group>"; };
@@ -130,6 +135,7 @@
 		D0105A385175D259AAD19FBA /* HourlyChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HourlyChart.swift; sourceTree = "<group>"; };
 		D1F9A8A0D261DAD98773C0AE /* SolodoroTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SolodoroTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D25B049D57DFC9CE3B79FF16 /* EmojiPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiPicker.swift; sourceTree = "<group>"; };
+		D2DB467AE082A1E3937B6D24 /* SolodoroLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolodoroLiveActivity.swift; sourceTree = "<group>"; };
 		D6F99E05C73E04059609455D /* FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
 		DEF8D571F9624406501BA883 /* OnboardingPage2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage2.swift; sourceTree = "<group>"; };
 		ED5A7AB0BB62D4180A54DF41 /* HapticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsService.swift; sourceTree = "<group>"; };
@@ -217,6 +223,7 @@
 			isa = PBXGroup;
 			children = (
 				A74A9D2AEFAB66CB4D6D7F84 /* SolodoroAttributes.swift */,
+				D2DB467AE082A1E3937B6D24 /* SolodoroLiveActivity.swift */,
 			);
 			path = LiveActivity;
 			sourceTree = "<group>";
@@ -295,6 +302,15 @@
 			path = Settings;
 			sourceTree = "<group>";
 		};
+		EDE50DBE3C2A0F3F4E578596 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				AC2B26AF8336CE0D266E5600 /* SolodoroWidget.swift */,
+				768C0C0DA94E25262388004B /* SolodoroWidgetBundle.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
 		F5FEA754E85CD3731317F6C2 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -317,6 +333,7 @@
 				CF1F1D591B31CD9820C05E11 /* Resources */,
 				FE22B32B0278717759B7A961 /* Services */,
 				73D62F0B0E3677DDC4F57E17 /* Views */,
+				EDE50DBE3C2A0F3F4E578596 /* Widget */,
 			);
 			path = Solodoro;
 			sourceTree = "<group>";
@@ -413,6 +430,7 @@
 			knownRegions = (
 				Base,
 				en,
+				tr,
 			);
 			mainGroup = 97EC1D97454E3548BE55BF1A;
 			minimizedProjectReferenceProxies = 1;
@@ -497,6 +515,9 @@
 				7B200B839931E60A5FE0D4FE /* SolodoroAttributes.swift in Sources */,
 				F7880DFF9A9FC0C1AFD050B9 /* SolodoroButton.swift in Sources */,
 				4D38703A66F8C48EF3B2A713 /* SolodoroCard.swift in Sources */,
+				D19E0486E6E6B167F9A6DDD7 /* SolodoroLiveActivity.swift in Sources */,
+				92EE7CBD2923BCA12D94A6C2 /* SolodoroWidget.swift in Sources */,
+				D8639EC1E6487A8F6E1EAE40 /* SolodoroWidgetBundle.swift in Sources */,
 				C6AC57A4102A8653269B0EBE /* Spacing.swift in Sources */,
 				22343848FF52ED911A9C2E7A /* StoreService.swift in Sources */,
 				59FE17FFEEEF7CEC471B4339 /* ThompsonSampler.swift in Sources */,
@@ -602,6 +623,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_KEY_CFBundleDisplayName = Solodoro;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -626,6 +648,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_KEY_CFBundleDisplayName = Solodoro;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
