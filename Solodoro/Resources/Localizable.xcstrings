@@ -481,6 +481,96 @@
         "en" : { "stringUnit" : { "state" : "translated", "value" : "efficiency" } }
       }
     },
+    "settings_title" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ayarlar" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } }
+      }
+    },
+    "settings_mode_auto" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Otomatik" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Automatic" } }
+      }
+    },
+    "settings_mode_manual" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Manual" } }
+      }
+    },
+    "settings_cancel" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "İptal" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel" } }
+      }
+    },
+    "settings_appearance" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Görünüm" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Appearance" } }
+      }
+    },
+    "settings_theme" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tema" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Theme" } }
+      }
+    },
+    "settings_theme_system" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sistem" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "System" } }
+      }
+    },
+    "settings_theme_light" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Açık" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Light" } }
+      }
+    },
+    "settings_theme_dark" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Koyu" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dark" } }
+      }
+    },
+    "settings_data" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Veri" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Data" } }
+      }
+    },
+    "settings_delete_all" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tüm verileri sil" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete all data" } }
+      }
+    },
+    "settings_delete_confirm" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sil" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete" } }
+      }
+    },
+    "settings_delete_warning" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bu işlem geri alınamaz." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This action cannot be undone." } }
+      }
+    },
+    "settings_export_csv" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "CSV olarak dışa aktar" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Export as CSV" } }
+      }
+    },
+    "settings_about" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hakkında" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "About" } }
+      }
+    },
     "Version" : {
       "localizations" : {
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Versiyon" } },

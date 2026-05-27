@@ -23,10 +23,8 @@ struct SettingsView: View {
             dataSection
             aboutSection
         }
-        .navigationTitle(String(localized: "settings_notifications").replacingOccurrences(of: "Bildirimler", with: "Ayarlar"))
+        .navigationTitle(String(localized: "settings_title"))
     }
-
-    // MARK: - Sections
 
     @ViewBuilder
     private var notificationsSection: some View {
@@ -40,8 +38,8 @@ struct SettingsView: View {
     private var algorithmSection: some View {
         Section(String(localized: "settings_algorithm")) {
             Picker(String(localized: "settings_recommendation_mode"), selection: $recommendationMode) {
-                Text("Otomatik").tag("auto")
-                Text("Manuel").tag("manual")
+                Text(String(localized: "settings_mode_auto")).tag("auto")
+                Text(String(localized: "settings_mode_manual")).tag("manual")
             }
 
             Button(String(localized: "settings_reset_algorithm"), role: .destructive) {
@@ -51,7 +49,7 @@ struct SettingsView: View {
                 Button(String(localized: "settings_reset_algorithm"), role: .destructive) {
                     resetAlgorithm()
                 }
-                Button("İptal", role: .cancel) {}
+                Button(String(localized: "settings_cancel"), role: .cancel) {}
             } message: {
                 Text(String(localized: "settings_reset_confirm"))
             }
@@ -77,31 +75,31 @@ struct SettingsView: View {
 
     @ViewBuilder
     private var appearanceSection: some View {
-        Section("Görünüm") {
-            Picker("Tema", selection: $appTheme) {
-                Text("Sistem").tag("system")
-                Text("Açık").tag("light")
-                Text("Koyu").tag("dark")
+        Section(String(localized: "settings_appearance")) {
+            Picker(String(localized: "settings_theme"), selection: $appTheme) {
+                Text(String(localized: "settings_theme_system")).tag("system")
+                Text(String(localized: "settings_theme_light")).tag("light")
+                Text(String(localized: "settings_theme_dark")).tag("dark")
             }
         }
     }
 
     @ViewBuilder
     private var dataSection: some View {
-        Section("Veri") {
-            Button("Tüm verileri sil", role: .destructive) {
+        Section(String(localized: "settings_data")) {
+            Button(String(localized: "settings_delete_all"), role: .destructive) {
                 showDeleteAlert = true
             }
-            .alert("Tüm verileri sil", isPresented: $showDeleteAlert) {
-                Button("Sil", role: .destructive) {
+            .alert(String(localized: "settings_delete_all"), isPresented: $showDeleteAlert) {
+                Button(String(localized: "settings_delete_confirm"), role: .destructive) {
                     deleteAllData()
                 }
-                Button("İptal", role: .cancel) {}
+                Button(String(localized: "settings_cancel"), role: .cancel) {}
             } message: {
-                Text("Bu işlem geri alınamaz.")
+                Text(String(localized: "settings_delete_warning"))
             }
 
-            Button("CSV olarak dışa aktar") {
+            Button(String(localized: "settings_export_csv")) {
                 exportCSV()
             }
         }
@@ -109,18 +107,16 @@ struct SettingsView: View {
 
     @ViewBuilder
     private var aboutSection: some View {
-        Section("Hakkında") {
+        Section(String(localized: "settings_about")) {
             NavigationLink(String(localized: "insights_how_it_works")) {
                 AlgorithmExplanationView()
             }
 
-            NavigationLink("Hakkında") {
+            NavigationLink(String(localized: "settings_about")) {
                 AboutView()
             }
         }
     }
-
-    // MARK: - Actions
 
     private func resetAlgorithm() {
         for session in sessions {
