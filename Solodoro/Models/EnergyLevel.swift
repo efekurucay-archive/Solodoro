@@ -15,7 +15,12 @@ enum EnergyLevel: Int, CaseIterable {
         }
     }
 
-    var localizationKey: String {
-        "energy_\(self)"
+    var localizedName: String {
+        switch self {
+        case .drained: String(localized: "energy_drained")
+        case .neutral: String(localized: "energy_neutral")
+        case .good: String(localized: "energy_good")
+        case .energized: String(localized: "energy_energized")
+        }
     }
 }

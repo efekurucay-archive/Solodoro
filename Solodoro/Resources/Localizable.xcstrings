@@ -1,10 +1,10 @@
 {
   "sourceLanguage" : "tr",
   "strings" : {
-    "home_recommendation_minutes %d" : {
+    "home_recommendation_minutes %lld" : {
       "localizations" : {
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%d dakika önerilir" } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "%d minutes recommended" } }
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%lld dakika önerilir" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%lld minutes recommended" } }
       }
     },
     "home_recommendation_default" : {
@@ -25,10 +25,10 @@
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Change duration" } }
       }
     },
-    "home_today_summary %@ %d" : {
+    "home_today_summary %@ %lld" : {
       "localizations" : {
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$d seans" } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$d sessions" } }
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$lld seans" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$lld sessions" } }
       }
     },
     "home_phase_cold_start" : {
@@ -37,16 +37,28 @@
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Initial learning period. Starting with standard 25 minutes." } }
       }
     },
-    "home_phase_exploration %d" : {
+    "home_phase_exploration %lld" : {
       "localizations" : {
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hangi sürede daha iyi odaklandığını öğreniyorum. %d dakika öneriyorum." } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "Learning which duration works best for you. Suggesting %d minutes." } }
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hangi sürede daha iyi odaklandığını öğreniyorum. %lld dakika öneriyorum." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Learning which duration works best. Suggesting %lld minutes." } }
       }
     },
-    "home_phase_personalization_bucket %@ %d %d" : {
+    "home_phase_personalization_bucket %@ %lld %lld" : {
       "localizations" : {
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ seanslarında %2$d dakika ile %%%3$d verimliydin." } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "You were %3$d%% productive with %2$d minutes during %1$@ sessions." } }
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ seanslarında %2$lld dakika ile %%%3$lld verimliydin." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You were %3$lld%% productive with %2$lld minutes during %1$@ sessions." } }
+      }
+    },
+    "Senin için %lld dakika öneriyorum." : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Senin için %lld dakika öneriyorum." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Suggesting %lld minutes for you." } }
+      }
+    },
+    "%@ için %lld dakika deniyorum." : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ için %2$lld dakika deniyorum." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Trying %2$lld minutes for %1$@." } }
       }
     },
     "active_pause" : {
@@ -79,16 +91,22 @@
         "en" : { "stringUnit" : { "state" : "translated", "value" : "This session will be marked as ended early." } }
       }
     },
-    "active_of_total %d" : {
+    "active_of_total %lld" : {
       "localizations" : {
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%d dakika içinden" } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "of %d minutes" } }
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%lld dakika içinden" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "of %lld minutes" } }
       }
     },
     "complete_title" : {
       "localizations" : {
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Seans tamamlandı" } },
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Session complete" } }
+      }
+    },
+    "complete_subtitle %lld %lld" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld / %2$lld dakika" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld / %2$lld minutes" } }
       }
     },
     "complete_question" : {
@@ -415,10 +433,10 @@
         "en" : { "stringUnit" : { "state" : "translated", "value" : "Session complete" } }
       }
     },
-    "notification_session_complete_body %d" : {
+    "notification_session_complete_body %lld" : {
       "localizations" : {
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%d dakika odaklandın. Geri bildirim için dokun." } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "You focused for %d minutes. Tap for feedback." } }
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "%lld dakika odaklandın. Geri bildirim için dokun." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "You focused for %lld minutes. Tap for feedback." } }
       }
     },
     "notification_break_complete_title" : {

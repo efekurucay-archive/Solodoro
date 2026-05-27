@@ -21,7 +21,7 @@ struct SessionCompleteView: View {
                     .font(.title2.weight(.medium))
                     .foregroundStyle(Color.textPrimary)
 
-                Text("\(session.actualDuration) " + String(localized: "active_of_total \(session.plannedDuration)"))
+                Text(String(localized: "complete_subtitle \(session.actualDuration) \(session.plannedDuration)"))
                     .font(.subheadline)
                     .foregroundStyle(Color.textSecondary)
             }
@@ -49,7 +49,7 @@ struct SessionCompleteView: View {
             }
             .padding(.top, Spacing.sm)
 
-            breakSuggestion
+            breakSuggestionView
 
             Spacer()
         }
@@ -73,13 +73,18 @@ struct SessionCompleteView: View {
     }
 
     @ViewBuilder
-    private var breakSuggestion: some View {
+    private var breakSuggestionView: some View {
         let isLongBreak = session.contextSessionsToday % 4 == 0
-        let key = isLongBreak ? "complete_break_long" : "complete_break_short"
-
-        Text(String(localized: "\(key)"))
-            .font(.caption)
-            .foregroundStyle(Color.textTertiary)
-            .padding(.top, Spacing.sm)
+        if isLongBreak {
+            Text(String(localized: "complete_break_long"))
+                .font(.caption)
+                .foregroundStyle(Color.textTertiary)
+                .padding(.top, Spacing.sm)
+        } else {
+            Text(String(localized: "complete_break_short"))
+                .font(.caption)
+                .foregroundStyle(Color.textTertiary)
+                .padding(.top, Spacing.sm)
+        }
     }
 }

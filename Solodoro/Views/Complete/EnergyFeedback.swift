@@ -17,13 +17,13 @@ struct EnergyFeedback: View {
                             .background(Color.backgroundSecondary)
                             .clipShape(RoundedRectangle(cornerRadius: 14))
 
-                        Text(String(localized: "\(level.localizationKey)"))
+                        Text(level.localizedName)
                             .font(.caption)
                             .foregroundStyle(Color.textSecondary)
                     }
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel(String(localized: "\(level.localizationKey)"))
+                .accessibilityLabel(level.localizedName)
             }
         }
     }

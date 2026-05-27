@@ -3,14 +3,16 @@ import SwiftUI
 struct PaywallView: View {
     @Environment(\.dismiss) private var dismiss
 
-    private let features: [(icon: String, key: String)] = [
-        ("infinity", "paywall_feature_unlimited"),
-        ("slider.horizontal.3", "paywall_feature_custom"),
-        ("chart.bar", "paywall_feature_insights"),
-        ("icloud", "paywall_feature_icloud"),
-        ("platter.filled.top.and.arrow.up.iphone", "paywall_feature_live_activity"),
-        ("sparkles", "paywall_feature_future"),
-    ]
+    private var features: [(icon: String, text: String)] {
+        [
+            ("infinity", String(localized: "paywall_feature_unlimited")),
+            ("slider.horizontal.3", String(localized: "paywall_feature_custom")),
+            ("chart.bar", String(localized: "paywall_feature_insights")),
+            ("icloud", String(localized: "paywall_feature_icloud")),
+            ("platter.filled.top.and.arrow.up.iphone", String(localized: "paywall_feature_live_activity")),
+            ("sparkles", String(localized: "paywall_feature_future")),
+        ]
+    }
 
     var body: some View {
         NavigationStack {
@@ -32,10 +34,10 @@ struct PaywallView: View {
                     }
 
                     VStack(alignment: .leading, spacing: Spacing.md) {
-                        ForEach(features, id: \.key) { feature in
+                        ForEach(Array(features.enumerated()), id: \.offset) { _, feature in
                             PaywallFeatureRow(
                                 icon: feature.icon,
-                                text: String(localized: "\(feature.key)")
+                                text: feature.text
                             )
                         }
                     }
