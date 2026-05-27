@@ -463,6 +463,24 @@
         "en" : { "stringUnit" : { "state" : "translated", "value" : "I treat each session as a data point. I combine your completion rate, energy report, and interruption count into a 'productivity score.' I group this score by time of day and predict the duration that will bring you the highest score next session.\n\nFirst 10 sessions are getting-to-know-you — I suggest the standard 25 minutes.\n\n10-50 is exploration: I prioritize less-tried durations.\n\n50+ sessions is personalization: a model unique to you has formed." } }
       }
     },
+    "insights_minutes_short" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "dk" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "min" } }
+      }
+    },
+    "insights_sessions_short" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "seans" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "sessions" } }
+      }
+    },
+    "insights_efficiency" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "verim" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "efficiency" } }
+      }
+    },
     "Version" : {
       "localizations" : {
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Versiyon" } },

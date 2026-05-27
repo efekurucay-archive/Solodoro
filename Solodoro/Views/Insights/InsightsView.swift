@@ -54,9 +54,9 @@ struct InsightsView: View {
                     .foregroundStyle(Color.textPrimary)
 
                 HStack(spacing: Spacing.xl) {
-                    statItem(value: "\(totalMinutes)", label: "dk")
-                    statItem(value: "\(sessionCount)", label: String(localized: "insights_history"))
-                    statItem(value: "\(Int(avgReward * 100))%", label: "verim")
+                    statItem(value: "\(totalMinutes)", label: String(localized: "insights_minutes_short"))
+                    statItem(value: "\(sessionCount)", label: String(localized: "insights_sessions_short"))
+                    statItem(value: "\(Int(avgReward * 100))%", label: String(localized: "insights_efficiency"))
                 }
             }
         }

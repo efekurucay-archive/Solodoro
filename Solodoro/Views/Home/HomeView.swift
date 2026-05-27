@@ -26,11 +26,11 @@ struct HomeView: View {
     }
 
     private var todaySummary: String {
-        let hours = todayFocusMinutes / 60
-        let minutes = todayFocusMinutes % 60
-        let timeString = hours > 0
-            ? "\(hours)s \(minutes)dk"
-            : "\(minutes)dk"
+        let formatter = DateComponentsFormatter()
+        formatter.allowedUnits = [.hour, .minute]
+        formatter.unitsStyle = .abbreviated
+        formatter.zeroFormattingBehavior = .dropAll
+        let timeString = formatter.string(from: TimeInterval(todayFocusMinutes * 60)) ?? "0m"
         return String(localized: "home_today_summary \(timeString) \(todaySessionCount)")
     }
 
@@ -134,26 +134,30 @@ struct CustomDurationSheet: View {
     @Binding var duration: Int
     let onStart: () -> Void
 
+    private let durations = Array(stride(from: 5, through: 90, by: 5))
+
     var body: some View {
         VStack(spacing: Spacing.lg) {
             Text(String(localized: "home_custom_duration"))
                 .font(.title3.weight(.medium))
                 .foregroundStyle(Color.textPrimary)
+                .padding(.top, Spacing.sm)
 
-            Stepper(value: $duration, in: 5...90, step: 5) {
-                Text("\(duration)")
-                    .font(.system(size: 48, weight: .light, design: .monospaced))
-                    .foregroundStyle(Color.solodoroAccent)
-                    .frame(maxWidth: .infinity)
+            Picker("", selection: $duration) {
+                ForEach(durations, id: \.self) { min in
+                    Text("\(min) dk")
+                        .tag(min)
+                }
             }
-            .padding(.horizontal, Spacing.xl)
+            .pickerStyle(.wheel)
+            .frame(height: 180)
 
             SolodoroButton(title: String(localized: "home_start_button")) {
                 onStart()
             }
             .padding(.horizontal, Spacing.lg)
         }
-        .padding(.vertical, Spacing.xl)
+        .padding(.vertical, Spacing.lg)
         .background(Color.backgroundSecondary)
     }
 }
