@@ -23,7 +23,7 @@ final class AdaptiveEngine {
     func recommendDuration() -> Recommendation {
         let validSessionCount = sessions.count
 
-        if validSessionCount < 10 {
+        if validSessionCount < 1 {
             return Recommendation(
                 duration: 25,
                 phase: .coldStart,
@@ -31,7 +31,7 @@ final class AdaptiveEngine {
             )
         }
 
-        if validSessionCount < 50 {
+        if validSessionCount < 20 {
             let ucb = UCBSampler(arms: arms, sessions: sessions)
             let arm = ucb.pickArm()
             return Recommendation(
